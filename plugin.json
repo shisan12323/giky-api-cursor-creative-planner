@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "giky-api-creative-planner",
+  "version": "0.1.0",
+  "description": "Plan and quote image and short-video creative with 20 workflow Skills and the public Giky API model catalog.",
+  "author": {"name": "Giky API", "url": "https://gikyapi.com/"},
+  "homepage": "https://gikyapi.com/",
+  "repository": "https://github.com/shisan12323/giky-api-cursor-creative-planner",
+  "keywords": ["image-generation", "video-generation", "creative-brief", "pricing"]
+}
